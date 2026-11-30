@@ -65,6 +65,7 @@
         "group": "Механики",
         "icon": "settings",
         "pages": [
+          "mechanics/end",
           "mechanics/blueprints",
           "mechanics/horses",
           "mechanics/social",
