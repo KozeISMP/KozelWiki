@@ -12,6 +12,9 @@
     "races/scorched",
     "races/scorpion",
     "races/penguin",
-    "races/necrofrost"
+    "races/necrofrost",
+    "races/patriot",
+    "races/drowned-people",
+    "races/Captain-of-the-Drowned"
   ]
 }
