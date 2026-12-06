@@ -69,6 +69,8 @@
           "mechanics/blueprints",
           "mechanics/horses",
           "mechanics/social",
+          "mechanics/weather-and-umbrellas",
+          "mechanics/illnesses",
           "mechanics/sex"
         ]
       },
